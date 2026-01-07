@@ -68,15 +68,18 @@ export function generateAvatar(text, options = {}) {
   // Simple noise filter using feTurbulence
   const filterId = `noise-${Math.floor(rng() * 100000)}`;
 
-  // Clip path for circle shape
+  // Clip path configuration
+  const clipId = `clip-${Math.floor(rng() * 100000)}`;
   let clipPathDef = '';
-  let clipPathAttr = '';
   
   if (shape === 'circle') {
-    const clipId = `clip-${Math.floor(rng() * 100000)}`;
     clipPathDef = `<clipPath id="${clipId}"><circle cx="50" cy="50" r="50" /></clipPath>`;
-    clipPathAttr = `clip-path="url(#${clipId})"`;
+  } else {
+    // Default to square clip to prevent overflow of abstract shapes
+    clipPathDef = `<clipPath id="${clipId}"><rect width="100" height="100" /></clipPath>`;
   }
+  
+  const clipPathAttr = `clip-path="url(#${clipId})"`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
     <defs>

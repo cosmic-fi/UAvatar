@@ -1,6 +1,16 @@
 # UAvatar
 
+[![npm version](https://img.shields.io/npm/v/uavatar.svg?style=flat-square)](https://www.npmjs.com/package/uavatar)
+[![npm downloads](https://img.shields.io/npm/dm/uavatar.svg?style=flat-square)](https://www.npmjs.com/package/uavatar)
+[![license](https://img.shields.io/npm/l/uavatar.svg?style=flat-square)](https://github.com/cosmic-fi/uavatar/blob/main/LICENSE)
+
 Deterministic SVG avatar generator for any name.
+
+<p align="left">
+  <a href="https://uavatar.cosmicfi.dev">
+    <img src="https://img.shields.io/badge/Live-Demo-ff3e00?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
 
 ## Features
 
